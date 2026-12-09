@@ -2,7 +2,9 @@
 
 Technical appendix and supplementary material for the IAAI-27 paper (Emerging Applications of AI track).
 
-Yuan Cao, Wei Luo, Jihai Zhang, Wei Chen, Xiaoyu Qiu, Liu Wang, Zhijun Yang, Mengchang Wang, Wotao Yin
+Yuan Cao\*, Wei Luo\*, Jihai Zhang\*, Wei Chen, Xiaoyu Qiu, Liu Wang, Zhijun Yang, Mengchang Wang, Wotao Yin†
+
+\*Equal contribution. †Corresponding author.
 
 Peking University · Alibaba DAMO Academy · CHN ENERGY Hydrogen Technology Co., Ltd.
 
